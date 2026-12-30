@@ -18,9 +18,9 @@ Diffusion Approximations for Thompson Sampling in the Small Gap Regime. [Preprin
 
 The Typical Behavior of Bandit Algorithms. [Preprint](https://linfanf.github.io/files/The_typical_behavior_of_bandit_algorithms.pdf). With Peter W. Glynn.
 
-Regret Tails in Structured Bandits. [Preprint]().
+Poisson Limits of Bernoulli Bandits. [Preprint](https://linfanf.github.io/files/Poisson_Limits_of_Bernoulli_Bandits.pdf). With Wenjia Ba, Peter W. Glynn and J. Michael Harrison.
 
-Poisson Limits of Bernoulli Bandits. [Preprint](). With Wenjia Ba, Peter W. Glynn and J. Michael Harrison.
+Regret Tails in Structured Bandits. [Preprint]().
 
 Change-point Testing for Risk Measures in Time Series. [Journal of Financial Econometrics, 2026](https://linfanf.github.io/files/Change_point_testing_for_risk_measures_in_time_series.pdf). With Junting Duan, Peter W. Glynn and Markus Pelger.
 
